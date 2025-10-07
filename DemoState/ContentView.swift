@@ -8,7 +8,8 @@
 import SwiftUI
 
 struct ContentView: View {
-@State var number = 3
+//als var number niet @State is dan increment number niet
+    @State var number = 3
 //    var number2 = MyNumber()
 @State var number2 = MyNumber()
     
